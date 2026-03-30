@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>KpopVault.id</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <h1>KpopVault.id</h1>
+    <p>Your Ultimate K-Pop Merch Destination</p>
+</header>
+
+<!-- ================= NAVBAR ================= -->
+<div class="navbar">
+
+    <!-- KIRI -->
+    <div class="nav-left">
+        <h2>KPOP STORE</h2>
+
+        <div class="menu">
+            <a href="#" onclick="event.preventDefault(); showHome(event)">Home</a>
+            <a href="#" onclick="event.preventDefault(); showToko(event)">Toko</a>
+            <a href="#" onclick="event.preventDefault(); showNewArrival(event)">New Arrival</a>
+            <a href="#" onclick="event.preventDefault(); showPromo(event)">Promo</a>
+            <a href="#" onclick="event.preventDefault(); showBestSeller(event)">Best Seller</a>
+
+            <!-- DROPDOWN -->
+            <div class="dropdown">
+                <a href="#" onclick="event.preventDefault()">By Group ▾</a>
+
+                <div class="dropdown-content">
+                    <a href="#" onclick="event.preventDefault(); filterGroup('BTS')">BTS</a>
+                    <a href="#" onclick="event.preventDefault(); filterGroup('NCT')">NCT</a>
+                    <a href="#" onclick="event.preventDefault(); filterGroup('SEVENTEEN')">SEVENTEEN</a>
+                    <a href="#" onclick="event.preventDefault(); filterGroup('BOY NEXT DOOR')">Boy Next Door</a>
+                    <a href="#" onclick="event.preventDefault(); filterGroup('KPOP')">KPOP</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- KANAN -->
+    <div class="nav-right">
+        <button onclick="showWishlist()">❤️ Wishlist</button>
+        <button onclick="showOrders()">🛒 Pesanan</button>
+    </div>
+
+</div>
+
+<!-- ================= PRODUK ================= -->
+<section class="products" id="product-list"></section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="footer-container">
+        
+        <div class="footer-section">
+            <h3>HELP</h3>
+
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#" onclick="toggleOrder()">Cara Order</a></li>
+            </ul>
+
+            <ul>
+                <li><a href="#" onclick="event.preventDefault(); showHome(event)">Home</a></li>
+                <li><a href="#" onclick="showWishlist()">Wishlist</a></li>
+                <li><a href="#" onclick="showOrders()">Pesanan Saya</a></li>
+            </ul>
+
+            <div id="order-info" class="order-info">
+                <p>Silahkan hubungi admin kami melalui nomor:</p>
+                <p><strong>0821-4682-1271 (WhatsApp)</strong></p>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script src="script.js"></script>
+
+</body>
+</html>

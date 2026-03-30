@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Album Seventeen",
+    "category": "Album",
+    "group": "SEVENTEEN",
+    "price": 570000,
+    "image": "images/album.jpg",
+    "label": "New Arrival"
+  },
+  {
+    "name": "Lightstick BTS",
+    "category": "Lightstick",
+    "group": "BTS",
+    "price": 700000,
+    "image": "images/lightstick.jpg",
+    "label": "Best Seller"
+  },
+  {
+    "name": "NCT Photocard Set",
+    "category": "Photocard",
+    "group": "NCT",
+    "price": 150000,
+    "image": "images/photocard.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Jaehyun Fashion",
+    "category": "Fashion",
+    "group": "NCT",
+    "price": 500000,
+    "image": "images/fashion.jpg",
+    "label": "New Arrival"
+  },
+  {
+    "name": "Haechan Fashion",
+    "category": "Fashion",
+    "group": "NCT",
+    "price": 666666,
+    "image": "images/fashion2.jpg",
+    "label": "New Arrival"
+  },
+  {
+    "name": "Album NCT",
+    "category": "Album",
+    "group": "NCT",
+    "price": 300000,
+    "image": "images/album2.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Album BTS",
+    "category": "Album",
+    "group": "BTS",
+    "price":1700000,
+    "image": "images/album3.jpg",
+    "label": "Best Seller"
+  },
+  {
+    "name": "Lightstick Seventeen",
+    "category": "Lightstick",
+    "group": "SEVENTEEN",
+    "price": 700000,
+    "image": "images/lightstick2.jpg",
+    "label": "Best Seller"
+  },
+  {
+    "name": "Lightstick Boy Next Door",
+    "category": "Lightstick",
+    "group": "BOY NEXT DOOR",
+    "price": 780000,
+    "image": "images/lightstick3.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Lightstick KPOP F1",
+    "category": "Lightstick",
+    "group": "KPOP",
+    "price": "600000-2500000",
+    "image": "images/lightstick4.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Lightstick KPOP F2",
+    "category": "Lightstick",
+    "group": "KPOP",
+    "price": "600000-2500000",
+    "image": "images/lightstick5.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Somi Fashion",
+    "category": "Fashion",
+    "group": "KPOP",
+    "price": "357420",
+    "image": "images/fashion3.jpg",
+    "label": "New Arrival"
+  },
+  {
+    "name": "NingNing Fashion",
+    "category": "Fashion",
+    "group": "KPOP",
+    "price": "1096600",
+    "image": "images/fashion4.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Keychain Kpop Idol",
+    "category": "Keychain kpop Idol",
+    "group": "KPOP",
+    "price": "44000",
+    "image": "images/aksesoris.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Keychain Kpop Idol",
+    "category": "Keychain kpop Idol",
+    "group": "KPOP",
+    "price": "33000",
+    "image": "images/aksesoris1.jpg",
+    "label": "Promo"
+  },
+  {
+    "name": "Stiker",
+    "category": "Bundle/ Set",
+    "group": "KPOP",
+    "price": "25000",
+    "image": "images/Set.jpg",
+    "label": "New Arrival"
+  },
+  {
+    "name": "Paket hemat",
+    "category": "Bundle/ Set",
+    "group": "KPOP",
+    "price": "25000-444000",
+    "image": "images/Set1.jpg",
+    "label": "Promo"
+  }
+]
